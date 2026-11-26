@@ -1,7 +1,7 @@
 from vector_compare import compare_vector
 from search_algorithm import search_algorithm_vector_generation
 
-predefined_matrix = [[][][][]] ##import the predefined matrix of vectors to compare against
+predefined_matrix = [[2, 2, 2, 2]] ##import the predefined matrix of vectors to compare against
 def smart_search(argument):
 
     """

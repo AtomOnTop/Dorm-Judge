@@ -22,7 +22,7 @@ def generate_password_hash(user_id: str, password: str) -> str:
         hash_name='sha256',
         password=peppered_password.encode('utf-8'),
         salt=user_id.encode('utf-8'),
-        iterations=1_048_576
+        iterations=600_000
     )
 
     # Step 4: Convert the binary hash output into a hexadecimal string
